@@ -34,3 +34,7 @@ Currently operational as a Windows application, with cross-platform development 
 Developed independently by Bikul Baruah.
 
 © 2026 Bikul Baruah. All rights reserved.
+
+## Application Preview
+
+![DVPS QR Smart Print Homepage](WhatsApp%20Image%202026-12-26%20at%201.27.04%20PM.jpeg)
